@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Celebración de Cumpleaños</title>
+    <style>
+        body {
+            background:black;
+            font-family: Arial, Helvetica, sans-serif;
+            color: palevioletred;
+        }
+        .titulo-centrado {
+            text-align: center;
+            margin-top: 30px;
+        }
+        .swiper {
+            width: 100%;
+            margin-top: 40px;
+        }
+        .swiper-slide {
+            background-position: center;
+            background-size: cover;
+            width: 10px;
+        }
+        .swiper-slide img {
+            display: block;
+            width: 500px;
+            height: 500px;
+            object-fit: cover;
+            margin: 0 auto;
+        }
+
+        /* Media query para laptops y pantallas grandes */
+        @media (min-width: 900px) {
+            .swiper-slide img {
+                width: 500px;
+                height: 500px;
+            }
+            .titulo-centrado {
+                font-size: 2em;
+            }
+        }
+
+        /* Media query para tablets */
+        @media (max-width: 899px) and (min-width: 600px) {
+            .swiper-slide img {
+                width: 350px;
+                height: 350px;
+            }
+            .titulo-centrado {
+                font-size: 1.5em;
+            }
+        }
+
+        /* Media query para celulares */
+        @media (max-width: 599px) {
+            .swiper {
+                width: 100%;
+            }
+            .swiper-slide img {
+                width: 100vw;
+                height: auto;
+                max-height: 60vw;
+                object-fit: contain;
+            }
+            .titulo-centrado {
+                font-size: 1.1em;
+            }
+            marquee {
+                font-size: 1em !important;
+                height: 40px !important;
+            }
+            section[style] {
+                padding: 15px 5px !important;
+                font-size: 1em !important;
+            }
+        }
+    </style>
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"/>
+</head>
+<body>
+    <header>
+        <h1>¡Feliz Cumpleaños mi vida 🎂❤💗!</h1>
+    </header>
+    <main>
+        <marquee behavior="scroll" direction="up" scrollamount="3" style="height:60px; color:hotpink; font-size:1.5em; margin-bottom:20px;">
+            ¡Te amo mucho mi niña hermosa, disfruta tu día especial,sabes que de todo corazón te deseo lo mejor del mundo 
+            te amo mucho mucho mucho mi vida! 💗🎂✨
+        </marquee>
+        <h2 class="titulo-centrado">Feliz XV mi niña hermosa🥺🎂!</h2>
+        <section>
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="yaz/yaz1.jpg" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="yaz/yaz2.jpg" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="yaz/yaz3.jpg" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="yaz/yaz4.jpg" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="yaz/yaz5.jpg" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="yaz/yaz6.jpg" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="yaz/flor1.jpg" alt="">
+                    </div>
+                     <div class="swiper-slide">
+                        <img src="yaz2/yaz8.jpg" alt="">
+                    </div>
+                     <div class="swiper-slide">
+                        <img src="yaz2/yaz9.jpg" alt="">
+                    </div>
+                </div>
+                <!-- Puedes agregar paginación o navegación si lo deseas -->
+            </div>
+        </section>
+         </section>
+        <!-- Sección de audio -->
+        <section style="text-align:center; margin-top:40px;">
+            <h3>🎶 Escucha tu canción especial 🎶</h3>
+            <audio id="audioEspecial" controls>
+                <source src="yaz2/tema1.m4a" type="audio/mpeg"> 
+                Tu navegador no soporta el elemento de audio.
+            </audio>
+        </section>
+        <section style="text-align:center; margin-top:40px;">
+            <h3>🎶 Escucha tu segunda canción especial 🎶</h3>
+            <audio id="audioEspecial" controls>
+                <source src="yaz2/tema2.m4a" type="audio/mpeg"> 
+                Tu navegador no soporta el elemento de audio.
+            </audio>
+        </section>
+    </main>
+    <footer>
+        <p>&copy;💗💗💗 2025 Celebración de Cumpleaños de mi niña hermosa 💗💗💗💗</p>
+    </footer>
+    <!-- Sección de palabras especiales -->
+    <section style="background:rgba(255,192,203,0.1); color:palevioletred; text-align:center; padding:30px 10px; margin-top:20px; font-size:1.2em; border-radius:16px;">
+        <h3>Palabras para ti</h3>
+        <p>
+            Hoy celebramos tu vida, tu alegría y tu luz. Eres una persona maravillosa, llena de sueños y de amor.<br>
+            Que este nuevo año te traiga momentos inolvidables, mucha felicidad y que siempre recuerdes lo especial que eres.<br>
+            ¡Nunca dejes de sonreír y de perseguir tus sueños!<br>
+            Te amo infinitamente, mi niña hermosa. 💗✨
+        </p>
+    </section>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script src="JS/yaz.js"></script>
+</body>
+</html>
